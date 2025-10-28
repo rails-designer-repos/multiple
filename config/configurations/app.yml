@@ -1,0 +1,3 @@
+shared:
+  variant: <%= ENV.fetch("APP_VARIANT", "rails_designer") %>
+  name: <%= ENV.fetch("APP_NAME", "Rails Designer") %>
