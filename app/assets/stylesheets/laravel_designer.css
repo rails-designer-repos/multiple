@@ -1,0 +1,9 @@
+:root {
+  --primary-color: #f97316;
+}
+
+@layer components {
+  nav a {
+    --nav-item-color: var(--primary-color);
+  }
+}

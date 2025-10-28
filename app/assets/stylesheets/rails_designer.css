@@ -1,0 +1,27 @@
+:root {
+  --primary-color: #dc2626;
+}
+
+@layer base {
+  a:any-link {
+    text-decoration-line: none;
+    color: inherit;
+
+    &:not([class]) {
+      text-decoration-line: underline;
+      color: var(--primary-color);
+
+      &:hover {
+        text-decoration-line: none;
+      }
+    }
+  }
+}
+
+@layer components {
+  nav a {
+    --nav-item-background-color: var(--primary-color);
+    --nav-item-color: #fff;
+    --nav-item-border-radius: .5rem;
+  }
+}

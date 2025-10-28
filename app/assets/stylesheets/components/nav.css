@@ -1,0 +1,18 @@
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  column-gap: 1rem;
+  margin-block-start: .5rem;
+
+  a {
+    display: inline flex;
+    padding-block: .5rem;
+    padding-inline: 1rem;
+    font-weight; 600;
+    color: var(--nav-item-color, --primary-color);
+    text-decoration-line: none;
+    background-color: var(--nav-item-background-color);
+    border-radius: var(--nav-item-border-radius);
+  }
+}

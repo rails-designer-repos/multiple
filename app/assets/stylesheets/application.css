@@ -1,10 +1,29 @@
-/*
- * This is a manifest file that'll be compiled into application.css.
- *
- * With Propshaft, assets are served efficiently without preprocessing steps. You can still include
- * application-wide styles in this file, but keep in mind that CSS precedence will follow the standard
- * cascading order, meaning styles declared later in the document or manifest will override earlier ones,
- * depending on specificity.
- *
- * Consider organizing styles into separate files for maintainability.
- */
+@layer reset, base, components, utilities;
+
+@import url("./normalize.css") layer(reset);
+@import url("./components/nav.css") layer(components);
+
+@layer components {
+  .hero {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    padding-block: 12rem;
+
+    * {
+      margin-block: 0;
+    }
+
+    h1 {
+      font-size: 3rem;
+      letter-spacing: -.025em;
+    }
+
+    p {
+      margin-block-start: .5rem;
+      font-size: 1.875rem;
+    }
+  }
+}
